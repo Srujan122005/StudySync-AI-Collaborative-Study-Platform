@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables (Secrets!)
+.env
+.env.local
+
+# Backend local runtime data and uploads
+backend/data/
+backend/uploads/
+
+# Frontend (Next.js) build outputs
+frontend/.next/
+frontend/out/
+
+# System files and logs
+.DS_Store
+npm-debug.log*
+*.log
